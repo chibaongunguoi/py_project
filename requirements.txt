@@ -1,0 +1,8 @@
+beautifulsoup4
+colorama
+fastapi
+pydantic
+python-multipart
+keyboard
+requests
+uvicorn
